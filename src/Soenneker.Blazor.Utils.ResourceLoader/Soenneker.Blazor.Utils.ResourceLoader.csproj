@@ -47,7 +47,7 @@
     </ItemGroup>
 
     <ItemGroup>
-        <PackageReference Include="Soenneker.Asyncs.Locks" Version="11.0.126" />
+        <PackageReference Include="Soenneker.Asyncs.Locks" Version="11.0.127" />
         <PackageReference Include="Soenneker.Blazor.Utils.JsVariable" Version="11.0.1497" />
         <PackageReference Include="Soenneker.Extensions.ValueTask" Version="11.0.138" />
     </ItemGroup>
