@@ -48,11 +48,11 @@
     </ItemGroup>
 
     <ItemGroup>
-        <PackageReference Include="Soenneker.Asyncs.Locks" Version="11.0.149" />
-        <PackageReference Include="Soenneker.Blazor.Utils.JsVariable" Version="11.0.1600" />
+        <PackageReference Include="Soenneker.Asyncs.Locks" Version="11.0.150" />
+        <PackageReference Include="Soenneker.Blazor.Utils.JsVariable" Version="11.0.1603" />
         <PackageReference Include="Soenneker.Extensions.ValueTask" Version="11.0.144" />
     </ItemGroup>
     <ItemGroup>
-        <PackageReference Include="Soenneker.Gen.Web.Minifier" Version="11.0.195" PrivateAssets="all" />
+        <PackageReference Include="Soenneker.Gen.Web.Minifier" Version="11.0.196" PrivateAssets="all" />
     </ItemGroup>
 </Project>
